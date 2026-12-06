@@ -412,6 +412,7 @@ translations:
     deeplLanguage: it
     translators: []
     translations:
+      alert-insecure-environment: Stai accedendo a questa istanza tramite una connessione non sicura. Non potrai creare o leggere i secret.
       alert-secret-not-found: Questo non è il secret che stai cercando&hellip; - Se ti aspettavi di vedere il secret allora potrebbe essere stato compromesso poichè qualcun altro potrebbe aver già aperto il link.
       alert-something-went-wrong: Qualcosa non ha funzionato. Mi dispiace davvero&hellip;
       btn-create-secret: Crea il secret!
@@ -420,6 +421,7 @@ translations:
       btn-reveal-secret: Mostrami il secret!
       btn-reveal-secret-processing: Decrittazione del secret in corso…
       btn-show-explanation: Come funziona?
+      btn-theme-switcher-auto: Automatico
       expire-default: Scadenza predefinita
       expire-n-days: '{n} giorno | {n} giorni'
       expire-n-hours: '{n} ora | {n} ore'
@@ -446,12 +448,14 @@ translations:
       text-powered-by: Realizzato con
       text-pre-reveal-hint: Per rivelare il secret clicca su questo pulsante, ma attenzione perchè farlo lo cancellerà. Lo puoi vedere solo una volta!
       text-pre-url: 'Il tuo secret è stato creato e salvato usando questo URL:'
+      text-secret-burned: Il secret è stato distrutto con successo.
       text-secret-create-disabled: La creazione di nuovi secrets è disabilitata su questa istanza.
       title-explanation: Questo è come funziona&hellip;
       title-new-secret: Crea un nuovo secret
       title-reading-secret: Leggi il tuo secret&hellip;
       title-secret-create-disabled: Creazione secret disabilitata…
       title-secret-created: Secret creato!
+      tooltip-burn-secret: Distruggi subito il secret!
       tooltip-copy-to-clipboard: Copia nella clipboard
       tooltip-download-as-file: Scarica come file
   ja:
