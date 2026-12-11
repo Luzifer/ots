@@ -2,7 +2,7 @@ module github.com/Luzifer/ots/pkg/customization
 
 go 1.25.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/sirupsen/logrus v1.10.2

@@ -2,7 +2,7 @@ module translate
 
 go 1.26
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 replace github.com/Luzifer/ots/pkg/tplfunc => ../../pkg/tplfunc
 

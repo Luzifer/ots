@@ -2,7 +2,7 @@ module github.com/Luzifer/ots/pkg/client
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 replace github.com/Luzifer/ots/pkg/customization => ../customization
 
