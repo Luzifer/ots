@@ -34,8 +34,8 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.16.0(supports-color@8.1.1))
       '@redocly/cli':
-        specifier: 2.79.0
-        version: 2.79.0
+        specifier: 2.89.0
+        version: 2.89.0
       '@types/bootstrap':
         specifier: 5.2.11
         version: 5.2.11
@@ -466,9 +466,9 @@ packages:
   '@popperjs/core@2.11.8':
     resolution: {integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==}
 
-  '@redocly/cli@2.79.0':
-    resolution: {integrity: sha512-MbaH+fA0KqUoGPm82vc/MBhY9D097QK8vSQbZJGzHUcYl3evwnVL9c9hAe5J9C0BenlKTSDPe70YCRGZ/DLHlg==}
-    engines: {node: '>=22.12.0 || >=20.19.0 <21.0.0', npm: '>=10'}
+  '@redocly/cli@2.89.0':
+    resolution: {integrity: sha512-d8JzgssGgEisa+BXe0gTy0L34bthf8Ijpdhn0JPZoCuAP+sw1M0wFL/ErgxqkVXnSOfGgJGo3uHkUEZ0Jg1C7w==}
+    engines: {node: '>=22.13.0', npm: '>=10'}
     hasBin: true
 
   '@rolldown/pluginutils@1.1.1':
@@ -1721,7 +1721,7 @@ snapshots:
 
   '@popperjs/core@2.11.8': {}
 
-  '@redocly/cli@2.79.0': {}
+  '@redocly/cli@2.89.0': {}
 
   '@rolldown/pluginutils@1.1.1': {}
 
