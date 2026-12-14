@@ -12,7 +12,7 @@ jobs:
     runs-on: forgejo
 
     steps:
-      - uses: Luzifer/actions/dependencytrack-scan@207fd028b122b60f8218cbfff0cb7401d55f29a1 # develop
+      - uses: Luzifer/actions/dependencytrack-scan@8bf84e064a902ac38ea74fb9148c1725e4583e9c # develop
         with:
           token: ${{ secrets.DT_TOKEN }}
           url: https://dt.hub.luzifer.io
