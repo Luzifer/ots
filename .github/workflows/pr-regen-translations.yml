@@ -76,7 +76,7 @@ jobs:
           oras pull ${TRANSLATE_IMG}
           chmod +x translate
         env:
-          TRANSLATE_IMG: ghcr.io/luzifer/ots/translate-util:latest@sha256:f92751974e9903653d34d11cc9af5e85455adb755917ae3605ed419094c37825
+          TRANSLATE_IMG: ghcr.io/luzifer/ots/translate-util:latest@sha256:4bc01d0ad4af1d67d147c34ea449bb968620ee5cbbc96ad4657533f87faabe4c
 
       - name: Re-Generate embedded translations file
         run: ./translate
