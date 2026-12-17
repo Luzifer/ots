@@ -108,7 +108,7 @@ func CreateWithContext(ctx context.Context, instanceURL string, secret Secret, e
 		return "", time.Time{}, fmt.Errorf("encoding request payload: %w", err)
 	}
 
-	createURL := u.JoinPath(strings.Join([]string{".", "api", "create"}, "/"))
+	createURL := u.JoinPath(".", "api", "create")
 
 	if expireIn > time.Second {
 		createURL.RawQuery = url.Values{
@@ -177,7 +177,7 @@ func FetchWithContext(ctx context.Context, secretURL string) (s Secret, err erro
 	}
 	fragmentParts := strings.SplitN(fragment, "|", 2)
 
-	fetchURL := u.JoinPath(strings.Join([]string{".", "api", "get", fragmentParts[0]}, "/")).String()
+	fetchURL := u.JoinPath(".", "api", "get", url.PathEscape(fragmentParts[0])).String()
 
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, fetchURL, nil)
 	if err != nil {

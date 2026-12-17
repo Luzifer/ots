@@ -117,7 +117,7 @@ func loadSettings(ctx context.Context, instanceURL string) (c customization.Cust
 		return c, fmt.Errorf("parsing instance URL: %w", err)
 	}
 
-	createURL := u.JoinPath(strings.Join([]string{".", "api", "settings"}, "/"))
+	createURL := u.JoinPath(".", "api", "settings")
 
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, createURL.String(), nil)
 	if err != nil {

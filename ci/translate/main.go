@@ -294,11 +294,13 @@ func renderJSFile(tf translationFile) error {
 	}
 
 	if err = tpl.Execute(f, tf); err != nil {
-		f.Close() //nolint:errcheck,gosec // Short-lived fd-leak
+		_ = f.Close()
 		return fmt.Errorf("rendering js template: %w", err)
 	}
 
-	f.Close() //nolint:errcheck,gosec // Short-lived fd-leak
+	if err = f.Close(); err != nil {
+		return fmt.Errorf("closing tempfile: %w", err)
+	}
 
 	if err = os.Rename(cfg.OutputFile+".tmp", cfg.OutputFile); err != nil {
 		return fmt.Errorf("moving file in place: %w", err)
@@ -317,11 +319,13 @@ func saveTranslationFile(tf translationFile) error {
 	encoder.SetIndent(2)
 
 	if err = encoder.Encode(tf); err != nil {
-		f.Close() //nolint:errcheck,gosec // Short-lived fd-leak
+		_ = f.Close()
 		return fmt.Errorf("encoding translation file: %w", err)
 	}
 
-	f.Close() //nolint:errcheck,gosec // Short-lived fd-leak
+	if err = f.Close(); err != nil {
+		return fmt.Errorf("closing tempfile: %w", err)
+	}
 
 	if err = os.Rename(cfg.TranslationFile+".tmp", cfg.TranslationFile); err != nil {
 		return fmt.Errorf("moving file in place: %w", err)
