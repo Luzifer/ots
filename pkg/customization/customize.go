@@ -66,6 +66,7 @@ func Load(filename string) (cust Customize, err error) {
 	if err != nil {
 		if errors.Is(err, fs.ErrNotExist) {
 			logrus.Warn("customize file given but not found")
+			cust.applyFixes()
 			return cust, nil
 		}
 		return cust, fmt.Errorf("opening customize file: %w", err)
