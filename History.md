@@ -1,3 +1,23 @@
+# 1.24.1 / 2026-12-18
+
+* Bugfixes
+  * chore(deps): update dependency eslint-plugin-vue to v10.13.0 (#627)
+  * chore(deps): update dependency eslint to v10.17.0 (#646)
+  * chore(deps): update dependency globals to v17.15.0 (#631)
+  * chore(deps): update dependency @redocly/cli to v2.93.0 (#611)
+  * chore(deps): update dependency vue-eslint-parser to v10.5.1 (#629)
+  * chore(deps): update docker.io/library/golang docker tag to v1.27.5 (#639)
+  * chore(deps): update docker.io/valkey/valkey docker tag to v9.2.2 (#641)
+  * chore(deps): update ghcr.io/luzifer-docker/pnpm docker tag to v11.29.1 (#643)
+  * chore(deps): update go toolchain directive to v1.27.5 [security] (#637)
+  * chore(deps): update typescript-eslint monorepo to v8.76.0 (#647)
+  * chore(sec): update transitive node dependencies
+  * fix(deps): update dependency vue-i18n to v11.5.1 (#649)
+  * fix(deps): update dependency vue-router to v5.7.1 (#645)
+  * fix(deps): update dependency vue to v3.5.47 (#633)
+  * fix(deps): update module github.com/luzifer/rconfig/v2 to v2.6.4 (#650)
+  * fix(deps): update module github.com/redis/go-redis/v9 to v9.24.1 (#625)
+
 # 1.24.0 / 2026-11-20
 
 * Translations
