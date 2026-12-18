@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/luzifer/ots:v1.24.1
+    image: ghcr.io/luzifer/ots:v1.24.2
     restart: always
     environment:
       # Optional, see "Customization" in README

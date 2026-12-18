@@ -1,3 +1,7 @@
+# 1.24.2 / 2026-12-18
+
+  * fix(sec): remove metrics rescans on HTTP request (GHSA-25r2-xrf8-6j93)
+
 # 1.24.1 / 2026-12-18
 
 * Bugfixes

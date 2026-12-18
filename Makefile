@@ -1,4 +1,4 @@
-PRODUCT_VERSION := v1.24.1
+PRODUCT_VERSION := v1.24.2
 
 default: build-local
 
