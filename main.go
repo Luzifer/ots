@@ -149,10 +149,11 @@ func main() {
 		ReadHeaderTimeout: time.Second,
 	}
 
-	// Start periodic stored metrics update (required for multi-instance
-	// OTS hosting as other instances will create / delete secrets and
-	// we need to keep up with that)
+	// Update stored metrics once at startup and then periodically (required
+	// for multi-instance OTS hosting as other instances will create / delete
+	// secrets and we need to keep up with that)
 	go func() {
+		updateStoredSecretsCount(store, collector)
 		for t := time.NewTicker(time.Minute); ; <-t.C {
 			updateStoredSecretsCount(store, collector)
 		}

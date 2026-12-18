@@ -140,7 +140,6 @@ func (a apiServer) handleCreate(res http.ResponseWriter, r *http.Request) {
 	}
 
 	a.collector.CountSecretCreated()
-	go updateStoredSecretsCount(a.store, a.collector)
 	a.jsonResponse(res, http.StatusCreated, apiResponse{
 		ExpiresAt: expiresAt,
 		Success:   true,
@@ -170,7 +169,6 @@ func (a apiServer) handleRead(res http.ResponseWriter, r *http.Request) {
 	}
 
 	a.collector.CountSecretRead()
-	go updateStoredSecretsCount(a.store, a.collector)
 	a.jsonResponse(res, http.StatusOK, apiResponse{
 		Success: true,
 		Secret:  secret,
