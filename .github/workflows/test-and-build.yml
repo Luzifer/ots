@@ -14,7 +14,7 @@ jobs:
         shell: bash
 
     container:
-      image: ghcr.io/luzifer-docker/action-env:2026.50.0@sha256:a9cff5c706de5fac0e8791714074ea3d781cafc2a2d00deaa4dabda7e3c594b4
+      image: ghcr.io/luzifer-docker/action-env:2026.51.0@sha256:2054f540f40471c067f3193770c7f7e86099737a077feac53a245beee05e9e96
       env:
         CGO_ENABLED: 0
         GOPATH: /go
