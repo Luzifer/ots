@@ -200,7 +200,10 @@ export default defineComponent({
         return false
       }
 
+      // Same format as the `accept` attribute of the file input: tokens
+      // may be surrounded by whitespace
       const accepted = this.customize.acceptedFileTypes.split(',')
+        .map((a: string) => a.trim())
       for (const fm of this.selectedFileMeta) {
         let isAccepted = false
 
@@ -388,9 +391,10 @@ export default defineComponent({
       if (/^(?:[a-z]+|\*)\/(?:[a-zA-Z0-9.+_-]+|\*)$/.test(accept)) {
         // That's likely supposed to be a mime-type
         return RegExp(`^${accept.replaceAll('*', '.*')}$`).test(fileMeta.type)
-      } else if (/^\.[a-z.]+$/.test(accept)) {
-        // That should be a file extension
-        return fileMeta.name.endsWith(accept)
+      } else if (/^\.[\w.+-]+$/.test(accept)) {
+        // That should be a file extension (matched case-insensitively
+        // like the browser does for the `accept` attribute)
+        return fileMeta.name.toLowerCase().endsWith(accept.toLowerCase())
       }
 
       // What exactly is it then? At least it can't accept anything.
